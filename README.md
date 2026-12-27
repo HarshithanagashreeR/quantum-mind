@@ -1,5 +1,7 @@
 # QuantumMind - hybrid quantum-classical cognitive state classification
 
+**Live demo:** [https://capable-kangaroo-0df9e3.netlify.app/](https://capable-kangaroo-0df9e3.netlify.app/)
+
 A runnable reference implementation of the QuantumMind framework from the literature review:
 classical signal processing -> compression -> classical **and** quantum classifiers -> subject-independent
 comparison -> few-shot personalization -> explainability -> dashboard.
