@@ -1,0 +1,44 @@
+8 subjects, 800 windows, 19 features
+Leave-one-subject-out comparison
+  LOSO subject 0 done
+  LOSO subject 1 done
+  LOSO subject 2 done
+  LOSO subject 3 done
+  LOSO subject 4 done
+  LOSO subject 5 done
+  LOSO subject 6 done
+  LOSO subject 7 done
+Personalization experiment
+  personalization subject 0 done
+  personalization subject 1 done
+  personalization subject 2 done
+  personalization subject 3 done
+  personalization subject 4 done
+  personalization subject 5 done
+  personalization subject 6 done
+  personalization subject 7 done
+Explainability + dashboard
+
+=== LOSO (mean over held-out subjects) ===
+                        balanced_acc  bal_sd  f1_macro  precision  recall    auc    ece  acc_noisy  accuracy  fit_s  pred_s
+model                                                                                                                     
+Random Forest                 0.925   0.056     0.922      0.936   0.918  0.993  0.136      0.871     0.922  0.403   0.014
+XGBoost                       0.916   0.057     0.913      0.940   0.896  0.992  0.061      0.866     0.914  0.076   0.001
+SVM-RBF                       0.906   0.085     0.900      0.923   0.904  0.995  0.074      0.865     0.902  0.668   0.002
+MLP (deep baseline)           0.879   0.091     0.871      0.901   0.882  0.996  0.110      0.834     0.875  0.371   0.001
+SVM-RBF (PCA-matched)         0.855   0.128     0.838      0.910   0.819  0.992  0.118      0.824     0.851  0.347   0.001
+QSVM (product map)            0.845   0.136     0.826      0.888   0.839  0.991  0.129      0.816     0.840  0.247   0.004
+VQC                           0.832   0.142     0.809      0.853   0.856  0.993  0.213      0.800     0.829  2.931   0.003
+QSVM (ZZ map)                 0.823   0.121     0.804      0.871   0.807  0.964  0.138      0.776     0.819  0.701   0.010
+QNN (re-uploading)            0.801   0.149     0.781      0.765   0.788  0.900  0.175      0.755     0.796  3.462   0.003
+VQC (no entanglement)         0.782   0.159     0.744      0.860   0.776  0.995  0.237      0.761     0.774  2.740   0.003
+
+=== Personalization: balanced accuracy vs calibration fraction ===
+ frac            0.00   0.05   0.10
+model                             
+QSVM (ZZ map)  0.823  0.846  0.943
+SVM-RBF        0.906  0.862  0.965
+VQC            0.832  0.841  0.975
+
+Dashboard: /home/claude/rerun2/dashboard.html
+Data: SYNTHETIC simulated EEG/physiology - validates the pipeline only; it says nothing about real quantum advantage.

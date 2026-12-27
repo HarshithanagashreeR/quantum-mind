@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+xgboost>=2.0   # optional; the XGBoost baseline is skipped if missing
+pytest>=8.0    # for tests only
+mne>=1.6       # optional raw EEG/STEW adapter

@@ -1,0 +1,47 @@
+  noise: subject 0
+  noise: subject 1
+  noise: subject 2
+  noise: subject 3
+  noise: subject 4
+  noise: subject 5
+  noise: subject 6
+  noise: subject 7
+  data efficiency: subject 0
+  data efficiency: subject 1
+  data efficiency: subject 2
+  data efficiency: subject 3
+  data efficiency: subject 4
+  data efficiency: subject 5
+  data efficiency: subject 6
+  data efficiency: subject 7
+  qubits: 2 done
+  qubits: 4 done
+  qubits: 6 done
+
+== noise
+                         0.00    0.25    0.50    1.00    1.50
+QSVM (ZZ map)          0.8232  0.8167  0.7900  0.7378  0.7288
+SVM-RBF                0.9057  0.8876  0.8847  0.8247  0.7239
+SVM-RBF (PCA-matched)  0.8555  0.8444  0.8313  0.7716  0.7583
+VQC                    0.8320  0.8219  0.8056  0.7650  0.7120
+
+== data_efficiency
+                            2       4       6       7
+QSVM (ZZ map)          0.8722  0.8517  0.8076  0.8232
+SVM-RBF                0.9150  0.8561  0.8937  0.9057
+SVM-RBF (PCA-matched)  0.8797  0.8460  0.8445  0.8555
+VQC                    0.8828  0.8611  0.7887  0.8320
+
+== qubits
+                            2       4       6
+QSVM (ZZ map)          0.7429  0.8232  0.7454
+QSVM (product map)     0.7803  0.8449  0.8423
+SVM-RBF (PCA-matched)  0.7582  0.8555  0.8434
+VQC                    0.7924  0.8320  0.8336
+
+== qubits_fit_s
+                           2      4       6
+QSVM (ZZ map)          0.642  1.474   3.122
+QSVM (product map)     0.467  0.521   0.870
+SVM-RBF (PCA-matched)  1.082  0.721   0.618
+VQC                    0.914  6.076  21.910
